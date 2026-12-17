@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-wraps-up-comfort-without-the-wrapping-paper"
 excerpt: "Comfort is a fine thing to give, and beauty and self-care deliver it when a perfect present seems out of reach."
 category: "finance-economy"
 date: "2026-12-17"
-coverImage: "/images/go-nails-e-gift-card-b2c.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 imageCredit: ""
 ---
